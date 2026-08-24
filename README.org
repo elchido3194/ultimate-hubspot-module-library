@@ -16,11 +16,16 @@ Additionally, we would like to keep these modules as *SIMPLE* as possible. There
 + [[https://developers.hubspot.com/docs/cms/start-building/introduction/classic-hubl-quickstart][HUBL+HTML]]
 + Vanilla CSS
 + Vanilla JS
-+ Node
 
 * Getting Started
-** TODO Add Prerequisites steps
-** TODO Add Installation steps
+** Prerequisites steps
++ Node Version 26
+** Installation steps
+You can install all the dependencies by running:
+#+begin_src bash
+npm install
+#+end_src
+
 * TODO Add Usage steps
 * TODO Add Roadmap
 * License
