@@ -1,0 +1,30 @@
+#+title: [WIP] - Ultimate Hubspot Module Library
+
+* About the Project
+This project will include a list of modules that you can easily include in your current Hubspot theme and/or website. Ideally, we would include all the modules that any non-heavily customized website would require.
+
+Our modules will be installed in a different folder from your theme but will compatible with it. Brand colors, fonts and logos will be inherited directly from the Hubspot instance.
+* Considerations
+While Hubspot does support React Based modules (with their Projects Framework), we have decided to use HUBL+HTML modules in this project. This is due to the fact that Projects in Hubspot are not editable from within Hubspot, and would require additional setup steps.
+
+HUBL+HTML, while being older, provides users with a more flexible and straightforward approach. You can install these modules directly from your Design Manager without any problems.
+
+We might revise this in the future, if needed.
+
+Additionally, we would like to keep these modules as *SIMPLE* as possible. There won't be any CSS preproccessors nor JS frameworks used. We will try to use Vanilla CSS and Vanilla JS unless it is *ABSOLUTELY* necessary.
+* Built With
++ [[https://developers.hubspot.com/docs/cms/start-building/introduction/classic-hubl-quickstart][HUBL+HTML]]
++ Vanilla CSS
++ Vanilla JS
++ Node
+
+* Getting Started
+** TODO Add Prerequisites steps
+** TODO Add Installation steps
+* TODO Add Usage steps
+* TODO Add Roadmap
+* License
+Distributed under the GNU General Public License. Please see [[file:LICENSE][LICENSE]] for more information
+* Contact
+Made by elchido3194 - Martin Diaz.
+If you have any issues, please contact martin@kalungi.com
