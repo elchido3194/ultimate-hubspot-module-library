@@ -1,0 +1,15 @@
+{
+  "name": "ultimate-hubspot-module-library",
+  "version": "1.0.0",
+  "description": "The only module library you will need for your Hubspot theme and/or website.",
+  "license": "GPL-3.0",
+  "author": "elchido3194",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@hubspot/cli": "^8.13.0"
+  }
+}
