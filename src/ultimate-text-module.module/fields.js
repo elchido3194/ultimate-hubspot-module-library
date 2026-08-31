@@ -45,6 +45,19 @@ module.exports = fieldOptions => {
 					default: "This is the Ultimate Text Module"
 				},
 				{
+					name: "text_alignment",
+					label: "Text Alignment",
+					help_text: "Please select where should the text be aligned to",
+					type: "choice",
+					display: "ratio",
+					choices: [
+						["left","Left"],
+						["center","Center"],
+						["right","Right"]
+					],
+					default: "left",
+				},
+				{
 					id: "advanced_options_tag",
 					name: "advanced_options",
 					label: "Advanced Options",

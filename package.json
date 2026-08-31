@@ -8,6 +8,7 @@
   "main": "index.js",
   "scripts": {
     "upload": "npx hs cms upload --convertFields src ultimate-hubspot-module-library",
+    "upload-dev": "npx hs cms upload --convertFields --saveOutput src ultimate-hubspot-module-library",
     "watch": "npx hs cms watch --convertFields src ultimate-hubspot-module-library",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
