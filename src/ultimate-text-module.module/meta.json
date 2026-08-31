@@ -1,0 +1,17 @@
+{
+  "label": "Ultimate Text Module",
+  "css_assets": [],
+  "external_js": [],
+  "global": false,
+  "help_text": "",
+  "content_types": [
+    "LANDING_PAGE",
+    "SITE_PAGE",
+    "BLOG_LISTING"
+  ],
+  "js_assets": [],
+  "other_assets": [],
+  "smart_type": "NOT_SMART",
+  "tags": [],
+  "is_available_for_new_content": true
+}

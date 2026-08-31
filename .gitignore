@@ -1,1 +1,4 @@
 /node_modules
+
+# HubSpot link folder
+.hs

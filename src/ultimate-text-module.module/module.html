@@ -1,0 +1,14 @@
+{% set general_attributes = {"class": "", "style": ""} %}
+{% set general_classes = module.advanced_options.class.classes | join(' ') %}
+{% do general_attributes.update({"class": general_classes })%}
+
+<div {{general_attributes | xmlattr}}>
+	{% for text in module.text %}
+
+	{% set tag_attributes = { "class": "", "style": "" } %}
+	{% set tag_classes = text.advanced_options.classes | join(' ') %}
+	{% do tag_attributes.update({"class": tag_classes})%}
+
+	<{{text.tag}} {{tag_attributes | xmlattr}}>{{text.text}}</{{text.tag}}>
+	{% endfor %}
+</div>
